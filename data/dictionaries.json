@@ -1,0 +1,200 @@
+{
+  "sources": [
+    {
+      "code": "100",
+      "category": "业务报送数据",
+      "name": "前方地震应急指挥部"
+    },
+    {
+      "code": "101",
+      "category": "业务报送数据",
+      "name": "后方地震应急指挥部"
+    },
+    {
+      "code": "120",
+      "category": "业务报送数据",
+      "name": "应急指挥技术系统"
+    },
+    {
+      "code": "121",
+      "category": "业务报送数据",
+      "name": "社会服务工程应急救援系统"
+    },
+    {
+      "code": "200",
+      "category": "泛在感知数据",
+      "name": "互联网感知"
+    },
+    {
+      "code": "201",
+      "category": "泛在感知数据",
+      "name": "通信网感知"
+    },
+    {
+      "code": "202",
+      "category": "泛在感知数据",
+      "name": "舆情网感知"
+    },
+    {
+      "code": "203",
+      "category": "泛在感知数据",
+      "name": "电力系统感知"
+    },
+    {
+      "code": "205",
+      "category": "泛在感知数据",
+      "name": "其他感知"
+    },
+    {
+      "code": "206",
+      "category": "泛在感知数据",
+      "name": "国家应急广播"
+    },
+    {
+      "code": "300",
+      "category": "其他数据",
+      "name": "承载体基础数据"
+    }
+  ],
+  "carriers": [
+    {
+      "code": "0",
+      "name": "文字",
+      "icon": "text"
+    },
+    {
+      "code": "1",
+      "name": "图像",
+      "icon": "image"
+    },
+    {
+      "code": "2",
+      "name": "音频",
+      "icon": "audio"
+    },
+    {
+      "code": "3",
+      "name": "视频",
+      "icon": "video"
+    },
+    {
+      "code": "4",
+      "name": "其他",
+      "icon": "other"
+    }
+  ],
+  "disasters": [
+    {
+      "code": "101001",
+      "category": "震情",
+      "subcategory": "震情信息",
+      "indicator": "地理位置",
+      "indicatorCode": "001",
+      "unit": ""
+    },
+    {
+      "code": "101002",
+      "category": "震情",
+      "subcategory": "震情信息",
+      "indicator": "时间",
+      "indicatorCode": "002",
+      "unit": ""
+    },
+    {
+      "code": "101003",
+      "category": "震情",
+      "subcategory": "震情信息",
+      "indicator": "震级",
+      "indicatorCode": "003",
+      "unit": "级"
+    },
+    {
+      "code": "101004",
+      "category": "震情",
+      "subcategory": "震情信息",
+      "indicator": "震源深度",
+      "indicatorCode": "004",
+      "unit": "km"
+    },
+    {
+      "code": "201001",
+      "category": "人员伤亡及失踪",
+      "subcategory": "死亡",
+      "indicator": "受灾人数",
+      "indicatorCode": "001",
+      "unit": "人"
+    },
+    {
+      "code": "202001",
+      "category": "人员伤亡及失踪",
+      "subcategory": "受伤",
+      "indicator": "受灾人数",
+      "indicatorCode": "001",
+      "unit": "人"
+    },
+    {
+      "code": "301001",
+      "category": "房屋破坏",
+      "subcategory": "土木",
+      "indicator": "一般损坏面积",
+      "indicatorCode": "001",
+      "unit": "㎡"
+    },
+    {
+      "code": "302001",
+      "category": "房屋破坏",
+      "subcategory": "砖木",
+      "indicator": "一般损坏面积",
+      "indicatorCode": "001",
+      "unit": "㎡"
+    },
+    {
+      "code": "303002",
+      "category": "房屋破坏",
+      "subcategory": "砖混",
+      "indicator": "严重损坏面积",
+      "indicatorCode": "002",
+      "unit": "㎡"
+    },
+    {
+      "code": "401001",
+      "category": "生命线工程灾情",
+      "subcategory": "交通",
+      "indicator": "受灾设施数",
+      "indicatorCode": "001",
+      "unit": "处"
+    },
+    {
+      "code": "402003",
+      "category": "生命线工程灾情",
+      "subcategory": "供水",
+      "indicator": "受灾程度",
+      "indicatorCode": "003",
+      "unit": "级"
+    },
+    {
+      "code": "504002",
+      "category": "次生灾害",
+      "subcategory": "岩溶塌陷",
+      "indicator": "灾害范围",
+      "indicatorCode": "002",
+      "unit": "km²"
+    },
+    {
+      "code": "502003",
+      "category": "次生灾害",
+      "subcategory": "滑坡",
+      "indicator": "受灾程度",
+      "indicatorCode": "003",
+      "unit": "级"
+    },
+    {
+      "code": "601001",
+      "category": "灾害预警",
+      "subcategory": "国家应急广播",
+      "indicator": "预警等级",
+      "indicatorCode": "001",
+      "unit": "级"
+    }
+  ]
+}
