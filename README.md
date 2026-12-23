@@ -22,12 +22,27 @@
 - Python 3.9 或更高版本
 - 浏览器：Edge、Chrome 或其他现代浏览器
 
+## 新设备运行
+
+完整的新电脑部署、Python 安装、项目下载、端口切换、数据备份、局域网访问和常见问题说明见：
+
+- [新设备运行说明.md](新设备运行说明.md)
+
+项目不依赖第三方 Python 包。Windows 新电脑的最短启动步骤：
+
+~~~powershell
+cd C:\mshd-disaster-data-platform
+py -3 server.py
+~~~
+
+然后打开 http://127.0.0.1:8765/。也可以双击 run.bat 启动服务。
+
 ## 快速启动
 
 在 PowerShell 中执行：
 
 ~~~powershell
-cd C:\Users\zheng\Documents\Codex\2026-12-22\new-chat-2\outputs\disaster-data-platform
+cd C:\mshd-disaster-data-platform
 py -3 server.py
 ~~~
 
@@ -40,7 +55,7 @@ py -3 server.py
 先启动平台服务，再打开第二个 PowerShell 窗口：
 
 ~~~powershell
-cd C:\Users\zheng\Documents\Codex\2026-12-22\new-chat-2\outputs\disaster-data-platform
+cd C:\mshd-disaster-data-platform
 $env:MSHD_CNEB_SIZE = "100"
 $env:MSHD_INTERVAL = "60"
 py -3 scripts\cneb_connector.py
@@ -107,7 +122,9 @@ disaster-data-platform/
 │   └── import_regions.py         行政区划导入工具
 ├── run.bat                       启动平台服务
 ├── run_cneb.bat                  启动国家应急广播接入
-└── README-项目说明.docx          Word 版项目说明
+├── 新设备运行说明.md             新电脑部署和迁移指南
+├── README-项目说明.docx          原始 Word 项目说明
+└── README-项目说明-新设备版.docx  含新电脑部署章节的 Word 说明
 ~~~
 
 ## 编码结构
@@ -129,4 +146,4 @@ disaster-data-platform/
 
 ## 项目说明
 
-仓库中同时提供 README-项目说明.docx，包含项目背景、功能模块、运行方式、实时接入、空间分析、接口目录和限制说明，适合提交实验报告或作为项目交付说明。
+仓库中提供 README-项目说明.docx 和 README-项目说明-新设备版.docx。后者额外包含新电脑部署、端口切换、数据迁移、局域网访问和常见问题说明，适合作为换机运行手册。
